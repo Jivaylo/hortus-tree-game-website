@@ -1,0 +1,14 @@
+
+{
+  "headers": [
+    {
+      "source": "/tree-game/Build/(.*)\\.br",
+      "headers": [
+        {
+          "key": "Content-Encoding",
+          "value": "br"
+        }
+      ]
+    }
+  ]
+}
