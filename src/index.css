@@ -1,0 +1,595 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #293b30;
+  background: #f7eee8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  height: 82px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f7eee8;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.logo span {
+  color: #cb6874;
+}
+
+.nav-links {
+  display: flex;
+  gap: 38px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.nav-links a {
+  transition: color .2s;
+}
+
+.nav-links a:hover {
+  color: #c65e6b;
+}
+
+.nav-button {
+  background: #293e32;
+  color: white;
+  padding: 13px 22px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-button:hover,
+.submit-button:hover {
+  background: #c65e6b;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 700px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  overflow: hidden;
+  color: white;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(35, 48, 39, .82),
+      rgba(35, 48, 39, .20)
+    ),
+    url('/images/game-background.png') center/cover no-repeat,
+    linear-gradient(120deg, #ce7880, #f3d9c9);
+}
+
+.hero-content {
+  max-width: 700px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.tag-dot {
+  width: 9px;
+  height: 9px;
+  background: #f3b4aa;
+  border-radius: 50%;
+}
+
+.hero h1 {
+  font-size: clamp(58px, 8vw, 105px);
+  line-height: .98;
+  letter-spacing: -6px;
+  font-weight: 800;
+}
+
+.hero h1 span {
+  color: #f3b4aa;
+}
+
+.hero-description {
+  max-width: 440px;
+  margin-top: 30px;
+  line-height: 1.8;
+  font-size: 15px;
+  color: #f2e8e1;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+  padding: 16px 25px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.primary-button {
+  background: #f3b4aa;
+  color: #293e32;
+}
+
+.primary-button:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.secondary-button {
+  border: 1px solid rgba(255,255,255,.7);
+}
+
+.secondary-button:hover {
+  background: white;
+  color: #293e32;
+}
+
+.hero-decoration {
+  position: absolute;
+  color: #f3b4aa;
+  opacity: .8;
+  animation: float 5s ease-in-out infinite;
+}
+
+.decoration-one {
+  right: 15%;
+  top: 20%;
+  font-size: 75px;
+}
+
+.decoration-two {
+  right: 30%;
+  bottom: 20%;
+  font-size: 55px;
+  animation-delay: 1s;
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 30px;
+  left: 10%;
+  right: 10%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #f2e8e1;
+}
+
+/* SHARED SECTION STYLING */
+
+.section-label {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  color: #b95e69;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-label span {
+  color: #293e32;
+}
+
+/* ABOUT */
+
+.about-section {
+  padding: 120px 10%;
+  background: #f7eee8;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 70px;
+  margin-top: 65px;
+}
+
+.about-content h2,
+.team-heading h2,
+.contact-intro h2 {
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.1;
+  letter-spacing: -3px;
+}
+
+.about-content h2 span,
+.team-heading h2 span,
+.contact-intro h2 span {
+  color: #c86d78;
+}
+
+.about-text {
+  padding-top: 8px;
+}
+
+.about-text p {
+  margin-bottom: 20px;
+  line-height: 1.9;
+  color: #77786e;
+  font-size: 14px;
+}
+
+/* PLAY SECTION */
+
+.play-section {
+  padding: 100px 10%;
+  background: #e9d8ce;
+}
+
+.play-card {
+  margin-top: 45px;
+  min-height: 430px;
+  background: #293e32;
+  color: white;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.play-symbol {
+  color: #f3b4aa;
+  font-size: 55px;
+  margin-bottom: 20px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.play-card > p {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #f3b4aa;
+  margin-bottom: 20px;
+}
+
+.play-card h2 {
+  font-size: clamp(40px, 6vw, 70px);
+  line-height: 1;
+  letter-spacing: -3px;
+}
+
+.play-card > span {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #d3d8d0;
+}
+
+.coming-soon {
+  margin-top: 30px;
+  border: 1px solid #f3b4aa;
+  color: #f3b4aa;
+  padding: 11px 22px;
+  border-radius: 30px;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* TEAM */
+
+.team-section {
+  padding: 120px 10%;
+  background: #f7eee8;
+}
+
+.team-heading {
+  margin-top: 55px;
+  margin-bottom: 45px;
+}
+
+.team-heading p {
+  margin-top: 18px;
+  color: #77786e;
+  font-size: 14px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.team-card {
+  transition: transform .3s;
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+}
+
+.team-image {
+  aspect-ratio: 4 / 4.5;
+  background: #e9d8ce;
+  border-radius: 8px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.team-image:nth-child(odd) {
+  background: #e8c1ba;
+}
+
+.team-image > span {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  font-size: 12px;
+  color: #293e32;
+}
+
+.team-placeholder {
+  font-size: 80px;
+  color: #b65c69;
+}
+
+.team-card h3 {
+  margin-top: 20px;
+  font-size: 17px;
+}
+
+.team-card p {
+  margin-top: 7px;
+  color: #88877e;
+  font-size: 12px;
+}
+
+/* CONTACT */
+
+.contact-section {
+  padding: 120px 10%;
+  background: #e9d8ce;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  margin-top: 65px;
+}
+
+.contact-intro {
+  position: relative;
+}
+
+.contact-intro > p {
+  margin-top: 25px;
+  color: #77786e;
+  line-height: 1.8;
+  max-width: 350px;
+  font-size: 14px;
+}
+
+.contact-decoration {
+  margin-top: 50px;
+  font-size: 90px;
+  color: #c86d78;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.contact-form input,
+.contact-form textarea {
+  border: 1px solid #d5c4ba;
+  border-radius: 5px;
+  background: #f7eee8;
+  padding: 16px;
+  margin-bottom: 25px;
+  outline: none;
+  color: #293e32;
+  font-size: 13px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #c86d78;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.submit-button {
+  border: none;
+  border-radius: 30px;
+  padding: 17px;
+  background: #293e32;
+  color: white;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.contact-form small {
+  margin-top: 12px;
+  color: #77786e;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* FOOTER */
+
+.footer {
+  min-height: 110px;
+  padding: 30px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #293e32;
+  color: white;
+  gap: 20px;
+}
+
+.footer p,
+.footer > a:last-child {
+  font-size: 11px;
+  color: #d3d8d0;
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 750px) {
+  .navbar {
+    height: 72px;
+    padding: 0 6%;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero {
+    min-height: 650px;
+    padding: 60px 7%;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: clamp(55px, 12vw, 80px);
+    letter-spacing: -4px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-bottom {
+    left: 7%;
+    right: 7%;
+    font-size: 8px;
+    gap: 15px;
+  }
+
+  .decoration-one {
+    right: 8%;
+    top: 10%;
+  }
+
+  .about-section,
+  .team-section,
+  .contact-section,
+  .play-section {
+    padding: 85px 7%;
+  }
+
+  .about-content,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 15px;
+  }
+
+  .team-heading h2,
+  .about-content h2,
+  .contact-intro h2 {
+    letter-spacing: -2px;
+  }
+
+  .footer {
+    padding: 30px 7%;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 420px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
